@@ -23,6 +23,8 @@ Tutorial - [http://www.circuitbasics.com/raspberry-pi-basics-setup-without-monit
 - - To manually enable on the headless system: Take the SD card and connect to the computer. Open the partition and create an "ssh" file (a file named ssh without Extention). This will enable ssh on the pi
 - - Connect the SD card back on the pi
 - - Now connect through putty as mentioned in the video - Went well
+
+- Open the rasp configuration using 'sudo raspi-config'
 - Based on the video, expanded the file system
 - In advanced option, enabled VNC server so remote access or GUI interface can be used
 
