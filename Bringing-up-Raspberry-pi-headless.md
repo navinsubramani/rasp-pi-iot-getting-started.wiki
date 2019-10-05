@@ -29,3 +29,6 @@ Tutorial - [http://www.circuitbasics.com/raspberry-pi-basics-setup-without-monit
 - Using VNC client, enter the IP address, user name and password to login into the pi - success!!
 
 Note: Change the Password through the Putty to be secure
+
+- Through VNC viewer, connect the pi to your wifi system
+- 
